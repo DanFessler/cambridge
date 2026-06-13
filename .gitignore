@@ -1,0 +1,30 @@
+# Python virtual environment
+.venv/
+env/
+venv/
+
+# Python caches / build
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Bundled third-party tools (downloaded locally, not redistributed)
+tools/
+
+# Runtime + machine-specific artifacts
+*.log
+relay/relay.log
+
+# Diagnostic captures / scratch output
+diag/*.png
+diag/*.txt
+fix/*.log
+fix/*.txt
+
+# OS / editor cruft
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/

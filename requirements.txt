@@ -1,0 +1,7 @@
+# CamBridge relay dependencies
+# Install into a virtual environment:  python -m venv .venv && .venv\Scripts\pip install -r requirements.txt
+opencv-python>=4.10        # camera capture via DirectShow / Media Foundation
+pyvirtualcam>=0.15         # publishes frames to the OBS Virtual Camera device
+pygrabber>=0.2             # resolves a DirectShow device by name -> index
+pystray>=0.19              # system-tray icon + menu
+Pillow>=10.0               # renders the tray icon
